@@ -1,0 +1,28 @@
+packages:
+  "framer-motion": "For page transitions, scroll animations, and interactive component states"
+  "recharts": "For rendering admin dashboard statistics charts"
+  "date-fns": "For formatting dates in blog posts, orders, and admin tables"
+  "react-hook-form": "For handling form state in lead capture, checkout, and admin panel"
+  "@hookform/resolvers": "For Zod schema validation integration with react-hook-form"
+
+images:
+  - path: "artifacts/jardim-da-mente/public/images/logo.png"
+    description: "A minimalist, elegant logo for 'Jardim da Mente 360', a psychopedagogy platform. Soft sage green and earthy tones. Features a subtle organic blend of a brain, a leaf, and a book. Transparent background."
+    aspect_ratio: "1:1"
+  - path: "artifacts/jardim-da-mente/public/images/hero-bg.png"
+    description: "A beautiful, calming abstract background featuring soft sage green and warm cream/beige gradients. Subtle organic shapes resembling leaves and soft morning light. Professional, warm, and inviting nature-inspired aesthetic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/jardim-da-mente/public/images/about-illustration.png"
+    description: "A high-quality, modern vector illustration in soft earthy tones (sage green, beige, terracotta). Shows a calm, welcoming learning environment or a stylized abstract representation of mental growth and education."
+    aspect_ratio: "4:3"
+  - path: "artifacts/jardim-da-mente/public/images/placeholder-product.png"
+    description: "A beautiful mockup of a digital psychopedagogy resource (like a workbook or activity sheet) surrounded by soft natural elements like eucalyptus leaves on a beige background."
+    aspect_ratio: "4:3"
+  - path: "artifacts/jardim-da-mente/public/images/placeholder-blog.png"
+    description: "A calming lifestyle photo aesthetic showing a neatly organized desk with a journal, a cup of tea, and some small potted plants, soft natural lighting."
+    aspect_ratio: "16:9"
+
+notes:
+  - Using @workspace/api-client-react for all data fetching
+  - Admin panel is exposed without auth as per requirements
+  - Using wouter for routing with standard React Query invalidation
